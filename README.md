@@ -9,8 +9,8 @@
 
 <h2>📂Projetos em destaque✨</h2>
 <div align="center">
-  <a href="https://github.com/Math-GomesC/Interactive-rating-component">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Math-GomesC&repo=Interactive-rating-component&theme=tokyonight">
+  <a href="https://github.com/Math-GomesC/Gerenciamento-de-Contratados">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Math-GomesC&repo=Gerenciamento-de-Contratados&theme=tokyonight">
   </a>
   
   <a href="https://github.com/Math-GomesC/Frontend-Mentor-Advice-generator-app">
